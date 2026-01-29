@@ -1,4 +1,4 @@
-# Liver_Segmentation_2D
+# Liver_Tumour_Segmentation_2D
 
 Clone this repo and cd into it
 
