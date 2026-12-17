@@ -1,4 +1,4 @@
-# Liver tumour segmentation in 2D, stacked back into a volume
+# Liver tumour segmentation in 2D, stacked back into a 3D volume
 
 A CT scan is a stack of axial slices. This project trains a **2D U-Net on those slices**, then at inference walks a new volume slice by slice and **stacks the predicted masks** into a 3D NIfTI in the original geometry.
 
